@@ -1,0 +1,79 @@
+[
+  {
+    "id": "hw-sup-fill-01",
+    "subjectId": "sub-hydrology",
+    "chapterId": "ch-hydro-1",
+    "knowledgePoint": "《水文条例》核心规定",
+    "type": "fill",
+    "stem": "《中华人民共和国水文条例》规定，水文事业是国民经济和社会发展的______公益事业；水文站网建设应当坚持流域与区域相结合、______、布局合理、防止重复，兼顾当前和长远需要的原则。",
+    "options": [],
+    "answer": "基础性；区域服从流域",
+    "explanation": "依据《中华人民共和国水文条例》第三条和第十一条规定。",
+    "difficulty": 2,
+    "frequencyLevel": "high",
+    "isRealExam": false,
+    "year": null,
+    "sourceFile": "中华人民共和国水文条例（2017年修正）.pdf",
+    "originalNumber": "水文条例重点填空1",
+    "pitfall": "注意是“基础性公益事业”，不是“营利性”或“一般性”。",
+    "mnemonic": "基础公益，区域服从流域",
+    "tags": [
+      "水文局专属",
+      "填空题",
+      "高频必背"
+    ],
+    "verifiedStatus": "verified",
+    "knowledgePointId": "kp-038"
+  },
+  {
+    "id": "hw-sup-fill-02",
+    "subjectId": "sub-hr-doc",
+    "chapterId": "ch-hr-2",
+    "knowledgePoint": "事业单位人事管理条例",
+    "type": "fill",
+    "stem": "《事业单位人事管理条例》规定，初次就业的工作人员与事业单位订立聘用合同期限3年以上的，试用期为______个月；工作人员连续旷工超过______个工作日，或者1年内累计旷工超过30个工作日的，事业单位可以解除聘用合同。",
+    "options": [],
+    "answer": "12；15",
+    "explanation": "依据《事业单位人事管理条例》第十三条、第十五条规定。",
+    "difficulty": 2,
+    "frequencyLevel": "high",
+    "isRealExam": false,
+    "year": null,
+    "sourceFile": "事业单位人事管理条例高频考点",
+    "originalNumber": "人事管理填空1",
+    "pitfall": "不要与《劳动合同法》的6个月试用期上限混淆，事业单位初次就业且3年以上为12个月。",
+    "mnemonic": "初聘三载试十二，连旷十五年三十",
+    "tags": [
+      "人事管理岗专属",
+      "填空题",
+      "高频必背"
+    ],
+    "verifiedStatus": "verified",
+    "knowledgePointId": "kp-015"
+  },
+  {
+    "id": "hw-sup-term-01",
+    "subjectId": "sub-hydrology",
+    "chapterId": "ch-hydro-2",
+    "knowledgePoint": "《水文条例》核心规定",
+    "type": "term",
+    "stem": "名词解释：国家基本水文测站与水文监测环境",
+    "options": [],
+    "answer": "1. 国家基本水文测站：是指为公益目的统一规划设立的对江河、湖泊、渠道、水库和流域基本水文要素进行长期连续观测的水文测站（分为国家重要水文测站和一般水文测站）。\n2. 水文监测环境：是指为确保监测到准确水文信息所必需的区域构成的立体空间。",
+    "explanation": "依据《中华人民共和国水文条例》第十三条、第四十四条定义。水文监测环境保护范围由县级人民政府按国务院水行政主管部门标准划定并设立地面标志。",
+    "difficulty": 3,
+    "frequencyLevel": "medium",
+    "isRealExam": false,
+    "year": null,
+    "sourceFile": "中华人民共和国水文条例（2017年修正）.pdf",
+    "originalNumber": "水文名词解释1",
+    "pitfall": "水文监测环境强调“立体空间”（含上空架线限制）。",
+    "mnemonic": "基本站=公益+长期连续；监测环境=立体空间",
+    "tags": [
+      "水文局专属",
+      "名词解释"
+    ],
+    "verifiedStatus": "verified",
+    "knowledgePointId": "kp-039"
+  }
+]
